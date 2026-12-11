@@ -10,6 +10,9 @@ let package = Package(
     ],
     targets: [
         .target(name: "SRPKit", dependencies: [.product(name: "BigInt", package: "BigInt")]),
-        .testTarget(name: "SRPKitTests", dependencies: ["SRPKit"])
+        .testTarget(
+            name: "SRPKitTests",
+            dependencies: ["SRPKit", .product(name: "BigInt", package: "BigInt")]
+        )
     ]
 )
