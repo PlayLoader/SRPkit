@@ -17,6 +17,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "$GITHUB_REF_NAME" \
+            --repo PlayLoader/SRPkit \
             --verify-tag \
             --title "SRPKit $GITHUB_REF_NAME" \
             --notes 'Preview release of SRPKit, a standalone Swift implementation of SRP-6a. Includes client and server sessions, verifier generation, and configurable protocol profiles. Source archives are provided by GitHub. The implementation has not been security-audited; see README.md before production use.' \
